@@ -1,0 +1,14 @@
+# Python crap
+__pycache__
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments & Cache
+.ruff_cache
+.venv
+
+# Personal
+drafts/
